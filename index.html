@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restauração de Fotos Antigas | Peça uma amostra</title>
+  <meta name="description" content="Restauração de fotografias antigas: manchas, rasgos e desbotamento removidos. Peça uma amostra pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOPO -->
+<nav class="nav">
+  <div class="wrap nav-in">
+    <span class="logo">Restore_Foto</span>
+    <a class="btn small-btn" href="#contato">Pedir amostra</a>
+  </div>
+</nav>
+
+<!-- APRESENTAÇÃO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Restauração de fotografias antigas</h1>
+      <p class="lead">Removemos manchas, rasgos e desbotamento das suas fotos de família. Envie uma foto e receba uma amostra gratuita do resultado.</p>
+      <a class="btn" href="#contato">Solicitar amostra grátis</a>
+    </div>
+    <div class="hero-static">
+      <figure>
+        <img src="img/antes-1.jpg" alt="Fotografia antes da restauração">
+        <figcaption>Antes</figcaption>
+      </figure>
+      <figure>
+        <img src="img/depois-1.jpg" alt="Fotografia depois da restauração">
+        <figcaption>Depois</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<!-- O QUE RESTAURAMOS -->
+<section class="sec alt">
+  <div class="wrap narrow">
+    <h2>O que restauramos</h2>
+    <ul class="list">
+      <li>Rasgos, dobras e riscos</li>
+      <li>Manchas de umidade e bolor</li>
+      <li>Fotos amareladas ou desbotadas</li>
+      <li>Partes faltando ou apagadas</li>
+      <li>Colorização de fotos em preto e branco</li>
+    </ul>
+  </div>
+</section>
+
+<!-- COMO PEDIR A AMOSTRA -->
+<section class="sec">
+  <div class="wrap narrow">
+    <h2>Como pedir sua amostra</h2>
+    <ol class="steps">
+      <li><strong>Envie uma foto.</strong> Fotografe com o celular em um local bem iluminado e mande pelo WhatsApp.</li>
+      <li><strong>Receba a amostra.</strong> Restauramos a sua foto para você ver o resultado, sem compromisso.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- EXEMPLOS -->
+<section class="sec alt">
+  <div class="wrap">
+    <h2 class="center">Exemplos</h2>
+    <p class="center sub">Exemplos de restauração antes e depois.</p>
+    <div class="example-grid">
+      <div class="example-pair">
+        <figure><img src="img/antes-0.jpg" alt="Exemplo 0 antes da restauração"><figcaption class="tag tag-l">Antes</figcaption></figure>
+        <figure><img src="img/depois-0.jpg" alt="Exemplo 0 depois da restauração"><figcaption class="tag tag-r">Depois</figcaption></figure>
+      </div>
+      <div class="example-pair">
+        <figure><img src="img/antes-2.jpg" alt="Exemplo 2 antes da restauração"><figcaption class="tag tag-l">Antes</figcaption></figure>
+        <figure><img src="img/depois-2.jpg" alt="Exemplo 2 depois da restauração"><figcaption class="tag tag-r">Depois</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="sec" id="contato">
+  <div class="wrap contact">
+    <div>
+      <h2>Solicite sua amostra</h2>
+      <p>Preencha ao lado e você será levado ao WhatsApp com a mensagem pronta. Se preferir, fale por um destes canais:</p>
+      <ul class="channels">
+        <li>WhatsApp: <a data-contact="whatsapp" data-text="phone" href="#">(00) 00000-0000</a></li>
+        <li>E-mail: <a data-contact="email" data-text="email" href="#">seuemail@exemplo.com</a></li>
+        <li>Instagram: <a data-contact="instagram" data-text="instagram" href="#" target="_blank" rel="noopener">@seuinstagram</a></li>
+      </ul>
+    </div>
+    <form id="quote-form" novalidate>
+      <label>Seu nome<input type="text" name="nome" required autocomplete="name"></label>
+      <label>Sobre a foto (opcional)<textarea name="msg" rows="3" placeholder="Ex.: foto de 1960, rasgada no canto e amarelada"></textarea></label>
+      <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      <p class="form-error" role="alert" hidden>Digite seu nome para continuar.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Restore_Foto &middot; &copy; <span id="year"></span></p>
+</footer>
+
+<a class="float-wa" data-contact="whatsapp" href="#contato" aria-label="Falar no WhatsApp">WhatsApp</a>
+
+<script src="script.js"></script>
+</body>
+</html>
